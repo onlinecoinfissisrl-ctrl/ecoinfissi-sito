@@ -1,0 +1,26 @@
+# ECOINFISSI SRL
+
+> Azienda produttrice di infissi in PVC e in alluminio con sede e showroom a Colliano (SA). Produce internamente controtelaio, cassonetto e infisso, consegnati pronti per la posa, e si occupa della posa in opera in Valle del Sele e in provincia di Salerno.
+
+- Indirizzo: Via Piani Grandi, 84020 Colliano (SA), Italia
+- Showroom: dal lunedì al sabato, 8:00-20:00
+- Telefono: +39 333 562 0167 / +39 334 915 1474
+- Email: ecoinfissi.tartaglia@gmail.com
+- Partita IVA: 06109880655
+- Instagram: https://www.instagram.com/ecoinfissi_srl
+- Mappa: https://maps.google.com/maps?cid=7487486825162945754
+- Zona servita: Valle del Sele e provincia di Salerno
+
+## Prodotti
+
+- [Infissi in PVC](https://www.ecoinfissitalia.it/infissi-pvc/): profili Aluplast, linee Tokyo e Denver, alzante scorrevole da 85 mm, portoncini Berlino. Di serie: vetro stratificato 33.1-16/18-33.1 basso emissivo con gas argon (o vetro 4S), canalina a bordo caldo, ferramenta perimetrale, anta-ribalta, microventilazione.
+- [Infissi in alluminio a taglio termico](https://www.ecoinfissitalia.it/infissi-alluminio/): sistemi Domal Top 65 (Uw 1,08 W/m²K con vetro Ug 0,6; Rw 46 dB), Top TB 65 Minimal, scorrevole C160 Smartline.
+- [Infissi minimali](https://www.ecoinfissitalia.it/infissi-minimali/): anta nascosta dietro il telaio e scorrevoli con nodo centrale sottile.
+- [Porte blindate](https://www.ecoinfissitalia.it/porte-blindate/): classe 3 e classe 4 antieffrazione (UNI EN 1627), marcatura CE.
+- [Oscuranti](https://www.ecoinfissitalia.it/oscuranti/): tapparelle, persiane, veneziane (anche nel vetro), frangisole.
+- [Zanzariere](https://www.ecoinfissitalia.it/zanzariere/): Roll Max a scorrimento verticale e Slide Pro a scorrimento orizzontale.
+
+## Come lavoriamo
+
+- Sopralluogo e misure, produzione nella sede di Colliano, posa in opera con un solo interlocutore.
+- Preventivo indicativo online con il configuratore: https://ecoinfissi-preventivatore-clienti.vercel.app/
