@@ -33,6 +33,7 @@ summary{cursor:pointer}
 .form-ok{display:none;margin:0;padding:14px 16px;border-radius:10px;background:#e8f2e5;color:#1f4d1a;font-weight:600}
 footer a,.rbri a,nav.rmenu a,main a[style*="font-weight: 700"]:not([style*="padding"]):not([style*="display"]){padding:8px 0}
 @media (max-width:760px){.rsec.rbri{padding-top:14px !important;padding-bottom:0 !important}}
+@media (min-width:1301px){.rhead{max-width:1360px !important}}
 @media (min-width:1500px){.rhead{max-width:1480px !important}}
 @media (min-width:961px){.rlarga{grid-column:1 / -1;flex-direction:row !important;align-items:center}.rlarga > img{width:calc((100% - 48px) / 3) !important;flex:none}}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7fb876;outline-offset:2px}
