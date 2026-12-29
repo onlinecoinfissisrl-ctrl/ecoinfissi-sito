@@ -26,4 +26,4 @@
 ## Come lavoriamo
 
 - Sopralluogo e misure, produzione nella sede di Colliano, posa in opera con un solo interlocutore.
-- Preventivo indicativo online con il configuratore: https://ecoinfissi-preventivatore.pages.dev/
+- Preventivo indicativo online con il configuratore: https://preventivatore.ecoinfissisrl.it/
